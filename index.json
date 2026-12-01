@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "title": { "en": "My DSH plugins", "zh": "我的 DSH 插件" },
+  "description": {
+    "en": "A starter index for DeepSeek Harness plugin discovery.",
+    "zh": "一个用于 DeepSeek Harness 插件发现的入门索引。"
+  },
+  "metadata": {
+    "categories": {
+      "subagents": { "title": { "en": "Subagents", "zh": "子代理" } }
+    },
+    "labels": {
+      "official": { "title": { "en": "Official", "zh": "官方" } }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-ai/dsh-subagent-codex",
+      "title": { "en": "Codex subagent", "zh": "Codex 子代理" },
+      "description": {
+        "en": "One-shot Codex subagent provider over the official app-server protocol.",
+        "zh": "通过官方 app-server 协议运行的一次性 Codex 子代理。"
+      },
+      "icon": "icons/demo.svg",
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/subagent/subagent-codex"
+      },
+      "metadata": {
+        "category": "subagents",
+        "labels": ["official"],
+        "keywords": ["subagent", "codex"]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007280,
+          "source": { "type": "npm" }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent-claude-code",
+      "title": { "en": "Claude Code subagent", "zh": "Claude Code 子代理" },
+      "description": {
+        "en": "One-shot Claude Code subagent provider over the official Agent SDK.",
+        "zh": "通过官方 Agent SDK 运行的一次性 Claude Code 子代理。"
+      },
+      "author": "DeepSeek",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/subagent/subagent-claude-code"
+      },
+      "metadata": {
+        "category": "subagents",
+        "labels": ["official"]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007329,
+          "source": { "type": "npm" }
+        }
+      ]
+    }
+  ]
+}
