@@ -21,7 +21,7 @@
         "en": "One-shot Codex subagent provider over the official app-server protocol.",
         "zh": "通过官方 app-server 协议运行的一次性 Codex 子代理。"
       },
-      "icon": "icons/demo.svg",
+
       "author": "DeepSeek",
       "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
       "repository": {
